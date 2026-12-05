@@ -1,0 +1,37 @@
+# EEG data for observing the video stimuli
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: EEG data for observing the video stimuli. This deposit contains 17 participant(s); 2 session label(s); 34 EEG recording(s); task(s): neorec. Source record: https://data.mendeley.com/datasets/s2dxrv45fr/1.
+This is EEG dataset collected within the research "Natural image reconstruction from brain waves: a novel visual BCI system with native feedback" https://www.biorxiv.org/content/10.1101/787101v3 Here we propose that observing visual stimuli of 5 different categories results in the different brain wave patterns decodable from noninvasive EEG. This hypothesis was tested on 17 subjects. All the data was collected by in autumn 2018, at MIPT Neurorobotics Lab, Dolgoprudny, Moscow Region, Russian Federation. The data was acquired using 128-channel MCS EEG Cap and NVX136 MCS amplifier, using NeoRec software provided by the manufacturer. The protocol included two sessions of the same video observing task. The video consisted of 117 different short clips, belonging to 5 different categories: abstract forms, waterfalls, faces, Goldberg mechanisms and speed. The clips were separated with black screen pauses of 2-3 seconds length. As for now, we cannot include the video itself due to copyright issues. We only provide screenshots of the video clips (except for category 2: faces). The detailed description can be found inside the ZIP archive.
+
+This BIDS dataset contains 34 recordings (34 EDF) from 17 subject labels, 12.2 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Anatoly Bobe, Dmitry Fastovets, Maria Komarova, Grigory Rashkov, Andrey Alekseev. "EEG data for observing the video stimuli". https://data.mendeley.com/datasets/s2dxrv45fr/1. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: EEG data for observing the video stimuli, https://doi.org/10.17632/s2dxrv45fr.1 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1109/icip.2015.7351055
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
+
+## At a glance
+
+- 17 participant(s); 2 session(s); 34 EEG recording(s); task(s): neorec; device (sidecar): n/a; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).

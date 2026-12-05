@@ -1,0 +1,28 @@
+{
+  "Name": "EEG data for observing the video stimuli",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Anatoly Bobe",
+    "Dmitry Fastovets",
+    "Maria Komarova",
+    "Grigory Rashkov",
+    "Andrey Alekseev"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/s2dxrv45fr.1",
+      "URL": "https://data.mendeley.com/datasets/s2dxrv45fr/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1109/icip.2015.7351055",
+    "https://data.mendeley.com/datasets/s2dxrv45fr/1",
+    "https://doi.org/10.1109/stcr51658.2021.9588981",
+    "https://doi.org/10.1109/tale52509.2021.9678555",
+    "https://doi.org/10.4218/etrij.13.0113.0194"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
