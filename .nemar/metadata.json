@@ -1,0 +1,101 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Anatoly Bobe": {},
+    "Dmitry Fastovets": {},
+    "Maria Komarova": {},
+    "Grigory Rashkov": {},
+    "Andrey Alekseev": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/s2dxrv45fr.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/icip.2015.7351055",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1109/stcr51658.2021.9588981",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1109/tale52509.2021.9678555",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.4218/etrij.13.0113.0194",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001193",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001193",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/787101",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/787101v3",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "EEG data for observing the video stimuli",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.38 GB (35 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG recordings from 17 participants who watched a video made up of 117 short clips from five categories: abstract forms, waterfalls, faces, Goldberg mechanisms and speed. The data were collected to test whether observing visual stimuli from different categories produces distinct brain wave patterns that can be decoded from noninvasive EEG. They support work on a visual brain-computer interface that reconstructs natural images from brain activity. This BIDS version is a signal-identical conversion of the original Mendeley Data release.",
+  "methods_description": "EEG was recorded in autumn 2018 at the MIPT Neurorobotics Lab with a 128-channel MCS EEG cap and an NVX136 MCS amplifier, using NeoRec software. The sampling rate was 500 Hz. Each participant completed two sessions of the same video-observation task. The clips were separated by 2-3 second black-screen pauses.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "video stimuli"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "image reconstruction"
+    },
+    {
+      "term": "stimulus category decoding"
+    }
+  ],
+  "source_hash": "54dde26b84a356e3bf2d2263f13b3b373129a09888ea1a17cfa5eb1893a905b6"
+}
