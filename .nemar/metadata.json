@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "EEG data for observing the video stimuli",
-  "description": "EEG recordings from 17 healthy participants who watched a video made up of 117 short clips from five categories: abstract forms, waterfalls, faces, Goldberg mechanisms and speed. Data were recorded over two sessions with a 128-channel cap at 500 Hz. The dataset was collected to test whether observing visual stimuli of different categories produces distinct brain wave patterns that can be decoded from noninvasive EEG, in support of a visual brain-computer interface for natural image reconstruction.",
-  "methods_description": "Data were collected in autumn 2018 at the MIPT Neurorobotics Lab using a 128-channel MCS EEG cap and an NVX136 MCS amplifier with NeoRec software. Each participant completed two sessions of the same video observation task. The video had 117 short clips from 5 categories, separated by 2-3 second black screen pauses.",
+  "description": "EEG recordings from 17 healthy participants who watched video clips from five categories (abstract forms, waterfalls, faces, Goldberg mechanisms, and speed). The dataset was collected to test whether observing different visual stimulus categories produces distinct brain wave patterns that can be decoded from noninvasive EEG, in support of a visual brain-computer interface for natural image reconstruction. Each participant completed two sessions of the same video-observation task.",
+  "methods_description": "Data were collected in autumn 2018 at the MIPT Neurorobotics Lab using a 128-channel MCS EEG cap and an NVX136 MCS amplifier with NeoRec software, sampled at 500 Hz. Each of the two sessions used a video of 117 short clips from 5 categories, separated by 2-3 second black-screen pauses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -96,5 +96,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bddeeee26753bd8d207c977d9c53ec1cb46ecf808e0de2066a25bb8dfff82738"
+  "source_hash": "dfccde96845e061f153fd29a23d7da4c06a7d5d1afb3a344c7fcb569f1919135"
 }
