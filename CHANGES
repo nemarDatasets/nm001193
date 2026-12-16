@@ -1,3 +1,6 @@
+1.0.3 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.2 2026-12-11
   - Added verified verbatim EthicsApprovals from Bobe et al. (bioRxiv doi:10.1101/787101v3, 17 subjects): local Institutional Ethical Committee (#5 of 18.05.2018).
   - Pinned SourceDatasets Version to "1" for Mendeley Data 10.17632/s2dxrv45fr.1 (CC-BY-4.0), added root LICENSE and .gitattributes, scrubbed README/CHANGES boilerplate, and queued NeuralReport.
