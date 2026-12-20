@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data for observing the video stimuli",
-  "description": "EEG recordings from 17 healthy participants who watched video clips from five categories (abstract forms, waterfalls, faces, Goldberg mechanisms, and speed). The dataset was collected to test whether observing different visual stimulus categories produces distinct brain wave patterns that can be decoded from noninvasive EEG, in support of a visual brain-computer interface for natural image reconstruction. Each participant completed two sessions of the same video-observation task.",
-  "methods_description": "Data were collected in autumn 2018 at the MIPT Neurorobotics Lab using a 128-channel MCS EEG cap and an NVX136 MCS amplifier with NeoRec software, sampled at 500 Hz. Each of the two sessions used a video of 117 short clips from 5 categories, separated by 2-3 second black-screen pauses.",
+  "description": "Continuous 128-channel EEG recordings from 17 healthy adults who watched video stimulus sequences in two sessions each. The sequences contained 117 short clips from five visual categories: abstract forms, waterfalls, faces, Rube Goldberg mechanisms, and high-speed motion. The data were collected at the MIPT Neurorobotics Lab for a study on natural image reconstruction from brain waves with a visual brain-computer interface.",
+  "methods_description": "EEG was recorded in autumn 2018 with a 128-channel MCS cap and an NVX136 amplifier using NeoRec software. The sampling rate was 500 Hz and the channel filter range was 0.5-50 Hz. Each file has 131 channels: 128 scalp electrodes referenced to A1/A2 and 3 differential channels. Each participant completed two sessions of video viewing, with 2-3 s black-screen pauses between clips. Recordings are stored in EDF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,7 +15,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "video stimuli"
@@ -28,9 +31,6 @@
     },
     {
       "term": "image reconstruction"
-    },
-    {
-      "term": "stimulus category decoding"
     }
   ],
   "related_identifiers": [
@@ -38,26 +38,6 @@
       "identifier": "10.17632/s2dxrv45fr.1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1109/icip.2015.7351055",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1109/stcr51658.2021.9588981",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1109/tale52509.2021.9678555",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.4218/etrij.13.0113.0194",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001193",
@@ -96,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "dfccde96845e061f153fd29a23d7da4c06a7d5d1afb3a344c7fcb569f1919135"
+  "source_hash": "b7c9d0a5e25ecce1282dceb9285f493ca9411c92daccc22baf225490399f3819"
 }
