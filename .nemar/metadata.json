@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data for observing the video stimuli",
-  "description": "Continuous 128-channel EEG recordings from 17 healthy adults who watched video clips from five visual categories (abstract forms, waterfalls, faces, Rube Goldberg mechanisms, and high-speed motion). Each participant completed two sessions. The data were collected in 2018 at the MIPT Neurorobotics Lab to support a visual brain-computer interface for natural image reconstruction from brain waves.",
-  "methods_description": "EEG was recorded with a 128-channel MCS cap and an NVX136 amplifier using NeoRec software at 500 Hz with a 0.5-50 Hz channel filter. Each file has 131 channels: 128 scalp electrodes referenced to A1/A2 and 3 differential channels. Participants viewed 117 short video clips separated by 2-3 s black-screen pauses across two sessions. Recordings are stored as EDF.",
+  "description": "This dataset contains 34 continuous 128-channel EEG recordings (about 12.2 hours) from 17 healthy adults who each completed two sessions of a video observation task. Participants watched a video composed of 117 short clips from five categories (abstract forms, waterfalls, faces, Goldberg mechanisms, and speed), separated by black-screen pauses. The data were collected to support a visual brain-computer interface study on natural image reconstruction from brain waves.",
+  "methods_description": "EEG was recorded in autumn 2018 at the MIPT Neurorobotics Lab using a 128-channel MCS cap and NVX-136 amplifier with NeoRec software, sampled at 500 Hz and referenced to the ears. Participants watched a video of 117 clips from five categories separated by 2-3 s black-screen pauses. Event annotations give the onset, duration, category and exemplar index of each clip.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,16 +18,19 @@
       "term": "EEG"
     },
     {
-      "term": "video stimuli"
+      "term": "video observation"
     },
     {
-      "term": "brain-computer interface"
+      "term": "visual brain-computer interface"
+    },
+    {
+      "term": "image reconstruction"
     },
     {
       "term": "visual perception"
     },
     {
-      "term": "image reconstruction"
+      "term": "naturalistic stimuli"
     }
   ],
   "related_identifiers": [
@@ -50,11 +53,6 @@
       "identifier": "10.1101/787101",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1101/787101v3",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -73,5 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d048cc4ac818f4c663747d906ff62c232d28b0fef1548cf976c438bd450a05ef"
+  "source_hash": "44e58d2e9bba1358fa5108d88d3cb20a899abbfba3a8ab69c4f746aca5b559c0"
 }
