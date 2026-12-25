@@ -21,7 +21,7 @@
     "https://data.mendeley.com/datasets/s2dxrv45fr/1",
     "https://doi.org/10.1101/787101v3"
   ],
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The human protocol was approved by the local Institutional Ethical Committee (#5 of 18.05.2018)."

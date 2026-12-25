@@ -741,7 +741,7 @@ html:has(.index-wrap) { scrollbar-gutter: stable; }
 <span class="tok-key">store_dtype</span> = <span class="tok-str">"float16"</span>
 
 <span class="tok-table">[tier.light]</span>
-<span class="tok-key">description</span> = <span class="tok-str">"3 participants, SLURM, fast iteration"</span>
+<span class="tok-key">description</span> = <span class="tok-str">"3 participants, fast iteration"</span>
 <span class="tok-key">query</span> = <span class="tok-str">"subject_index &lt; 3"</span>
 
 <span class="tok-table">[tier.light.infra]</span>
@@ -751,7 +751,7 @@ html:has(.index-wrap) { scrollbar-gutter: stable; }
 <span class="tok-key">cpus_per_task</span> = <span class="tok-num">10</span>
 
 <span class="tok-table">[tier.full]</span>
-<span class="tok-key">description</span> = <span class="tok-str">"all participants on SLURM"</span>
+<span class="tok-key">description</span> = <span class="tok-str">"all participants"</span>
 <span class="tok-key">time_decimation</span> = <span class="tok-num">1</span>
 
 <span class="tok-table">[tier.full.infra]</span>
@@ -989,7 +989,7 @@ function observeFigures(doc = document, onResize = null) {
     childList: true,
     subtree: true,
     attributes: true,
-    attributeFilter: ["hidden", "aria-hidden"],
+    attributeFilter: ["hidden", "aria-hidden"]
   });
   doc.addEventListener("load", schedule, true);
   win.addEventListener("resize", schedule);
@@ -1001,7 +1001,7 @@ function observeFigures(doc = document, onResize = null) {
       doc.removeEventListener("load", schedule, true);
       win.removeEventListener("resize", schedule);
       figureObservers.delete(doc);
-    },
+    }
   };
   figureObservers.set(doc, controller);
   schedule();
@@ -1058,7 +1058,7 @@ function figureSwitch(cfg = {}) {
       refit();
       setTimeout(refit, 400);
       setTimeout(refit, 1200);
-    },
+    }
   };
 }
 
@@ -1121,7 +1121,7 @@ function gaToggle(divId, nPart, defaultOpacity) {
       const indices = Array.from({ length: nPart }, (_, i) => i);
       const visibility = this.allShown ? true : "legendonly";
       Plotly.restyle(el, { visible: visibility }, indices);
-    },
+    }
   };
 }
 
@@ -1326,7 +1326,7 @@ onReady(() => {
         (svgText) =>
           new Promise((resolve, reject) => {
             const svgBlob = new Blob([svgText], {
-              type: "image/svg+xml;charset=utf-8",
+              type: "image/svg+xml;charset=utf-8"
             });
             const url = URL.createObjectURL(svgBlob);
             const img = new Image();

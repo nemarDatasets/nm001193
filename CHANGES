@@ -1,3 +1,5 @@
+1.0.5	2026-12-25
+	- Removed compute-scheduler wording from the derivatives/neuralreport quality-control summary. Recordings are unchanged.
 1.0.4	2026-12-20
 	- Replaced abridged LICENSE with official CC-BY-4.0 legal code, reconciled README counts (17 participants, 34 sessions, 34 EDF recordings, 131 channels at 500 Hz), documented directory layout and missing events tables, and pruned unrelated Crossref links from ReferencesAndLinks.
 1.0.3	2026-12-15
