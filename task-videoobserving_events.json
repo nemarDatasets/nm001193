@@ -1,0 +1,23 @@
+{
+  "onset": {
+    "Description": "Start of the video clip, from the upstream ann.csv column onsets_start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Clip duration: upstream onsets_end minus onsets_start",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Video clip category (upstream column labels)",
+    "Levels": {
+      "abstract": "Abstract forms (upstream label 0)",
+      "waterfall": "Waterfalls (upstream label 1)",
+      "face": "Faces (upstream label 2)",
+      "mechanism": "Goldberg mechanisms (upstream label 3)",
+      "speed": "Speed (upstream label 4)"
+    }
+  },
+  "exemplar": {
+    "Description": "Zero-based index of the clip within its category (upstream column exemplars)"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "TaskName": "video observing",
+  "Manufacturer": "Medical Computer Systems Ltd.",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": {
+    "EDF header prefilter": {
+      "high-pass (Hz)": 0.5,
+      "low-pass (Hz)": 50,
+      "notch (Hz)": 50
+    }
+  },
+  "RecordingDuration": 1303.998,
+  "RecordingType": "continuous",
+  "EEGReference": "A1 and A2 (reference of each channel is given in its name)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 128,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MISCChannelCount": 3,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Observing 117 short video clips from five categories, separated by black-screen pauses of 2-3 s.",
+  "ManufacturersModelName": "NVX-136",
+  "CapManufacturer": "Medical Computer Systems Ltd."
+}

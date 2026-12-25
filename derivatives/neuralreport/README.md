@@ -5,10 +5,10 @@ Automated signal quality and feasibility summary for `EEG data for observing the
 - **QC Status**: PASSED
 - **Modality**: EEG
 - **Tier**: light
-- **NeuralReport Mode**: route_study+validate_study
+- **NeuralReport Mode**: metadata_timeline_qc
 - **Subjects Analyzed**: 17
 - **Recordings Loaded**: 34 / 34
 - **Total Recording Duration**: 12.2411 hours
 - **Sampling Frequencies (Hz)**: 500.0
 - **Channel Counts**: {'min': 131, 'max': 131, 'median': 131.0, 'unique': [131]}
-- **Bad Channel Fraction**: 0.0171
+- **Bad Channel Fraction**: 0.0442
