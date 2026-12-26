@@ -25,5 +25,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The human protocol was approved by the local Institutional Ethical Committee (#5 of 18.05.2018)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001193"
 }
