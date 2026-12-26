@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data for observing the video stimuli",
-  "description": "This dataset contains 34 continuous 128-channel EEG recordings (about 12.2 hours) from 17 healthy adults who each completed two sessions of a video observation task. Participants watched a video composed of 117 short clips from five categories (abstract forms, waterfalls, faces, Goldberg mechanisms, and speed), separated by black-screen pauses. The data were collected to support a visual brain-computer interface study on natural image reconstruction from brain waves.",
-  "methods_description": "EEG was recorded in autumn 2018 at the MIPT Neurorobotics Lab using a 128-channel MCS cap and NVX-136 amplifier with NeoRec software, sampled at 500 Hz and referenced to the ears. Participants watched a video of 117 clips from five categories separated by 2-3 s black-screen pauses. Event annotations give the onset, duration, category and exemplar index of each clip.",
+  "description": "A BIDS-formatted EEG dataset of 34 continuous recordings (about 12.2 hours) from 17 healthy adults, each recorded in two sessions while watching a video of 117 short clips from five categories (abstract forms, waterfalls, faces, Goldberg mechanisms, speed). The data were collected at the MIPT Neurorobotics Lab to support research on visual brain-computer interfaces and natural image reconstruction from brain activity. Event annotations mark each clip and its category.",
+  "methods_description": "EEG was recorded at 500 Hz with a 128-channel MCS cap and an NVX-136 amplifier (Medical Computer Systems Ltd.) using NeoRec software. Channels were referenced to the ears. Participants watched a video of 117 clips from five categories, separated by 2-3 s black-screen pauses. Each of the 17 participants completed two sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,9 @@
       "term": "visual perception"
     },
     {
-      "term": "naturalistic stimuli"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -71,5 +73,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "44e58d2e9bba1358fa5108d88d3cb20a899abbfba3a8ab69c4f746aca5b559c0"
+  "source_hash": "27375d9045b27635e73554fefd4e14a95c60b6401bbbd3934f0d7c9ea6adada2"
 }
